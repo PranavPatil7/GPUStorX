@@ -1,7 +1,6 @@
-# NVIDIA GPUDirect Storage Kernel Module
+# GPUStorX – High Performance GPU Direct Storage Engine                                                        
 
-[![Build](https://github.com/jcfaracco/gds-nouveau-fs/actions/workflows/build.yml/badge.svg)](https://github.com/jcfaracco/gds-nouveau-fs/actions/workflows/build.yml)
-[![License](https://img.shields.io/badge/License-GPL--2.0-blue.svg)](LICENSE)
+
 
 A Linux kernel module that enables direct I/O between GPU memory and storage devices, bypassing CPU memory copies for maximum performance. This is the upstream-aligned version to anticipate changes in the API.
 
@@ -99,36 +98,3 @@ dmesg | tail -n 20
 
 The project includes a comprehensive self-test suite with automated test execution, stress testing, and detailed validation of core functionality. For complete testing documentation, available test suites, and usage instructions, see [tests README.md](src/tests/README.md).
 
-## 🤝 Contributing
-
-We welcome contributions! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
-
-If you need a comprehensive definition of this module, read the [module README.md](src/README.md).
-
-### Quick Contribution Guide
-
-1. 🐛 **File an issue** for bugs or feature requests
-2. 🔀 **Fork and create** a feature branch
-3. ✨ **Follow** conventional commit messages
-4. 📝 **Sign your commits** with `git commit -s`
-5. 🔍 **Submit** a pull request
-
-## 📄 License
-
-This project is licensed under GPL v2.0 for kernel module components
-
-See [LICENSE](LICENSE) for full details.
-
-## 🔗 Links
-
-- [NVIDIA GPUDirect Storage Documentation](https://docs.nvidia.com/gpudirect-storage/index.html)
-- [CUDA Toolkit Downloads](https://developer.nvidia.com/cuda-downloads)
-- [Mellanox OFED Downloads](https://www.mellanox.com/products/infiniband-drivers/linux/mlnx_ofed)
-
-## ⚠️ Disclaimer
-
-This is an upstream-aligned development version intended for integration with open-source GPU drivers. For production deployments, consider the official NVIDIA GPUDirect Storage release.
-
----
-
-**Note**: This project follows [Semantic Versioning](https://semver.org/) and uses [Conventional Commits](https://www.conventionalcommits.org/) for commit messages.
